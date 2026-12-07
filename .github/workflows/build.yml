@@ -1,0 +1,47 @@
+# Builds Anki Slam for Windows, macOS and Linux. Pushing a tag like v1.0.0
+# also publishes the builds as a GitHub release.
+name: Build
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    strategy:
+      matrix:
+        os: [windows-latest, macos-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install pyinstaller pillow
+      - name: Build
+        shell: bash
+        run: |
+          if [ "$RUNNER_OS" = "Windows" ]; then SEP=";"; ICON=assets/icon.ico; else SEP=":"; ICON=assets/logo.png; fi
+          python -m PyInstaller --noconfirm --onefile --windowed --name "Anki Slam" \
+            --add-data "sounds${SEP}sounds" --add-data "assets${SEP}assets" --icon "$ICON" anki_slam.py
+      - name: Package
+        shell: bash
+        run: |
+          cd dist
+          case "$RUNNER_OS" in
+            Windows) cp "Anki Slam.exe" ../AnkiSlam-Windows.exe ;;
+            macOS) ditto -c -k --keepParent "Anki Slam.app" ../AnkiSlam-macOS.zip ;;
+            Linux) chmod +x "Anki Slam" && tar czf ../AnkiSlam-Linux.tar.gz "Anki Slam" ;;
+          esac
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AnkiSlam-${{ runner.os }}
+          path: AnkiSlam-*
+      - if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: AnkiSlam-*

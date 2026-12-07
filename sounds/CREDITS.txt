@@ -1,0 +1,9 @@
+All sounds are CC0 (public domain). Volumes were normalised and converted to WAV.
+
+slam.wav          "Alert/menu effect" by chrispwns     https://opengameart.org/content/alertmenu-effect
+wrong.wav         "error_006" from Interface Sounds by Kenney (www.kenney.nl)
+                                                       https://kenney.nl/assets/interface-sounds
+angry.wav         "Short alarm" by yd                  https://opengameart.org/content/short-alarm
+done.wav          "Completion sound" by HaelDB         https://opengameart.org/node/5095
+tension.wav       "Heartbeat sounds" (slow) by bart    https://opengameart.org/content/heartbeat-sounds
+tension_fast.wav  "Heartbeat sounds" (fast) by bart    https://opengameart.org/content/heartbeat-sounds
