@@ -71,6 +71,6 @@ The logo in `assets/` was made for this project.
 
 ## How this was made
 
-Anki Slam was created by [Larncee](https://github.com/Larncee) together with
+Anki Slam was created by [Larnce O](https://larnce.com) together with
 [Claude](https://www.anthropic.com/claude), an AI assistant made by Anthropic, using
 Claude Code.
