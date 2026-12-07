@@ -74,11 +74,3 @@ The logo in `assets/` was made for this project.
 Anki Slam was created by [Larncee](https://github.com/Larncee) together with
 [Claude](https://www.anthropic.com/claude), an AI assistant made by Anthropic, using
 Claude Code.
-
-- **Larncee** came up with the idea and decided how it should work and feel: the
-  slams, the "get it right" mode, the key blocking, the sounds and the tension. They
-  also tested it and directed every change.
-- **Claude** wrote the code, found and prepared the CC0 sound effects, designed the
-  logo, and set up the builds and this GitHub repository.
-
-The commits are co-authored to reflect this.
