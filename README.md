@@ -7,6 +7,10 @@ A fun way to make doing flashcards more exhilarating if all you want to do is so
 Every few minutes, Anki Slam drags you into Anki to answer a flashcard. As soon as
 you've answered it, you're sent straight back to whatever you were doing.
 
+<p align="center">
+  <img src="assets/demo.gif" width="480" alt="Anki pops up over a game with a flashcard, and the player is sent back after answering it">
+</p>
+
 ## Download
 
 Grab the latest version for Windows, macOS or Linux from the
@@ -30,6 +34,11 @@ just run it.
 2. Open **Anki Slam**, choose how often you want to be slammed, how many cards per slam,
    and which deck (or let it pick any deck with cards due).
 3. Press **Start**, and get on with your work.
+
+<p align="center">
+  <img src="assets/screenshot-settings.png" width="360" alt="Anki Slam settings window, paused">
+  <img src="assets/screenshot-running.png" width="360" alt="Anki Slam running, counting down to the next slam">
+</p>
 
 When a slam happens, Anki jumps to the front showing a card. Answer it (Again / Hard /
 Good / Easy) and you're put back where you were. If you try to sneak away, Anki is pulled
