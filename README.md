@@ -74,7 +74,7 @@ built on its own operating system:
 - **Windows:** double-click `build_windows.bat` → `dist\Anki Slam.exe`
 - **macOS / Linux:** run `./build_mac_linux.sh` → `dist/Anki Slam.app` (Mac) or `dist/Anki Slam` (Linux)
 
-You can also just run it from source with `python anki_slam.py` (no extra packages needed).
+You can also just run it from source with `python anki_slam.py` (Python 3, no extra packages needed).
 
 The logo in `assets/` was made for this project.
 
